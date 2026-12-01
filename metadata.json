@@ -1,0 +1,6 @@
+{
+  "name": "GOD'S LOV8 — Digital Brand & Operations Prototype",
+  "description": "Stakeholder validation prototype combining the GOD'S LOV8 contemporary Christian streetwear storefront and centralised order-to-production management dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
